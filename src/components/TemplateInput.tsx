@@ -1,5 +1,6 @@
 import {useCallback} from 'react'
-import {PatchEvent, set, useFormCallbacks, useFormValue} from 'sanity'
+import {PatchEvent, set, useFormValue} from 'sanity'
+import {useFormCallbacks} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import type {SocialPostValue} from '../lib/types'
 import {TemplateBar} from './TemplateBar'

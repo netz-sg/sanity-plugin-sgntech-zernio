@@ -162,7 +162,7 @@ export function MediaEditor(props: {
               onChange={(event) =>
                 move({zoom: Number(event.currentTarget.value), cx: view.cx, cy: view.cy})
               }
-              style={{width: '100%'}}
+              style={{width: '100%', appearance: 'auto'}}
             />
             <Text size={0} muted>
               Drag the image to move it. {geometry.width}×{geometry.height} is what goes out.

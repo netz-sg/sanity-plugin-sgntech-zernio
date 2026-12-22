@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/netz-sg/sanity-plugin-sgntech-zernio/main/READ
 Studio v3
 ```
 
-The form only offers N/A, v2 and v3. This plugin targets Studio v5 and v6, which continue the v3
+The form only offers N/A, v2 and v3. This plugin targets Studio v6 and v7, which continue the v3
 architecture — v3 is the correct choice among the options given.
 
 ## Package URL

@@ -44,7 +44,7 @@ export function CalendarView(props: {
   ensureZernioStyles()
   const client = useClient({apiVersion: API_VERSION})
 
-  const today = useMemo(() => new Date(), [])
+  const [today] = useState(() => new Date())
   const [cursor, setCursor] = useState(() => new Date(today.getFullYear(), today.getMonth(), 1))
   const [mode, setMode] = useState<'month' | 'week'>('month')
   const [dragging, setDragging] = useState<string | undefined>()

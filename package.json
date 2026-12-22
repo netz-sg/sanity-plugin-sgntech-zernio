@@ -7,6 +7,7 @@
     "instagram",
     "sanity",
     "sanity-plugin",
+    "sanity-studio-plugin",
     "scheduling",
     "social-media",
     "studio-tool",
@@ -41,12 +42,8 @@
   },
   "publishConfig": {
     "exports": {
-      ".": {
-        "default": "./dist/index.js"
-      },
-      "./logic": {
-        "default": "./dist/logic.js"
-      },
+      ".": "./dist/index.js",
+      "./logic": "./dist/logic.js",
       "./package.json": "./package.json"
     }
   },
@@ -66,25 +63,25 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^11.0.17",
-    "@sanity/plugin-kit": "^10.0.2",
+    "@sanity/pkg-utils": "^14.3.6",
+    "@sanity/plugin-kit": "^12.2.0",
     "@types/react": "^19.2.18",
-    "oxfmt": "^0.60.0",
-    "oxlint": "^1.76.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.20.0",
-    "styled-components": "^6.4.4",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3",
     "vitest": "^3.2.4"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "sanity": "^6.9.2"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   }
 }
